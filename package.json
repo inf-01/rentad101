@@ -1,0 +1,32 @@
+{
+	"name": "cierre-fiscal-d101",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+		"test": "vitest run"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-vercel": "^6.3.4",
+		"@sveltejs/kit": "^2.16.0",
+		"@sveltejs/vite-plugin-svelte": "^5.0.0",
+		"@tailwindcss/vite": "^4.3.3",
+		"svelte": "^5.0.0",
+		"svelte-check": "^4.0.0",
+		"tailwindcss": "^4.3.3",
+		"typescript": "^5.0.0",
+		"vite": "^6.0.0",
+		"vitest": "^4.1.11"
+	},
+	"dependencies": {
+		"@supabase/supabase-js": "^2.120.0",
+		"read-excel-file": "^5.8.7",
+		"write-excel-file": "^4.1.7"
+	}
+}
