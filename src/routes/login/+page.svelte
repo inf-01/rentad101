@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
+	import CampoContrasena from '$lib/components/CampoContrasena.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import SiteHeader from '$lib/components/SiteHeader.svelte';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
@@ -87,18 +88,14 @@
 					/>
 				</div>
 
-				<div>
-					<label class="field-label" for="clave">Contraseña</label>
-					<input
-						id="clave"
-						class="field mt-1.5"
-						type="password"
-						autocomplete="current-password"
-						placeholder="Tu contraseña"
-						bind:value={password}
-						required
-					/>
-				</div>
+				<CampoContrasena
+					id="clave"
+					label="Contraseña"
+					bind:value={password}
+					autocomplete="current-password"
+					required
+					placeholder="Tu contraseña"
+				/>
 
 				{#if error}
 					<div

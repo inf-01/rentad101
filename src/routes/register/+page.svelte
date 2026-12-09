@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
+	import CampoContrasena from '$lib/components/CampoContrasena.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import SiteHeader from '$lib/components/SiteHeader.svelte';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
@@ -134,30 +135,22 @@
 				</div>
 
 				<div class="grid gap-4 sm:grid-cols-2">
-					<div>
-						<label class="field-label" for="clave">Contraseña</label>
-						<input
-							id="clave"
-							class="field mt-1.5"
-							type="password"
-							autocomplete="new-password"
-							placeholder="Mínimo 6"
-							bind:value={password}
-							required
-						/>
-					</div>
-					<div>
-						<label class="field-label" for="confirmar">Repetir contraseña</label>
-						<input
-							id="confirmar"
-							class="field mt-1.5"
-							type="password"
-							autocomplete="new-password"
-							placeholder="Otra vez"
-							bind:value={confirmar}
-							required
-						/>
-					</div>
+					<CampoContrasena
+						id="clave"
+						label="Contraseña"
+						bind:value={password}
+						autocomplete="new-password"
+						required
+						placeholder="Mínimo 6"
+					/>
+					<CampoContrasena
+						id="confirmar"
+						label="Repetir contraseña"
+						bind:value={confirmar}
+						autocomplete="new-password"
+						required
+						placeholder="Otra vez"
+					/>
 				</div>
 
 				<div>
